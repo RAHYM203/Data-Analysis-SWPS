@@ -2,8 +2,14 @@
 
 This repository contains my solutions for the Data Analysis course at SWPS University (2026).
 
+## Skills practiced
+- **NumPy:** arrays, indexing, vectorized operations
+- **pandas:** loading, cleaning, filtering, grouping and summarizing data
+- **Visualization:** matplotlib, seaborn and plotly for exploratory data analysis (EDA)
+- **Tools:** Python, Jupyter Notebook, Google Colab
+
 ## Lab Exercises
-* **Lab 1: (Data anaylysis techniques.)** [here](https://github.com/RAHYM203/Data-Analysis-SWPS-Lab1)
+* **Lab 1: (Data analysis techniques.)** [here](https://github.com/RAHYM203/Data-Analysis-SWPS-Lab1)
 * **Lab 2: (Data Analysis Techniques. Lab 2. Working with numpy, part 2)** [here](Data_analysis_SWPS_Lab2.ipynb)
 * **Lab 3: (Data Analysis Techniques. Lab 3. Working with numpy, part 3)** [here](Data_Analysis_SWPS_Lab3.ipynb)
 * **Lab 4: (Data Analysis Techniques. Lab 4. Introduction to pandas)** [here](Data_Analysis_SWPS_Lab4.ipynb)
